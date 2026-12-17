@@ -9,3 +9,4 @@ joblib
 jupyter
 streamlit
 plotly
+huggingface_hub

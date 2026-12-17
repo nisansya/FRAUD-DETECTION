@@ -1,7 +1,6 @@
+from huggingface_hub import hf_hub_download
 from pathlib import Path
 
-BASE_DIR = Path(__file__).resolve().parent.parent
-
-MODEL_PATH = BASE_DIR / "models" / "fraud_model.pkl"
-SCALER_PATH = BASE_DIR / "models" / "scaler.pkl"
-THRESHOLD_PATH = BASE_DIR / "models" / "threshold.pkl"
+MODEL_PATH = Path(hf_hub_download(repo_id="nisansya/fraud-model", filename="fraud_model.pkl"))
+SCALER_PATH = Path(hf_hub_download(repo_id="nisansya/fraud-model", filename="scaler.pkl"))
+THRESHOLD_PATH = Path(hf_hub_download(repo_id="nisansya/fraud-model", filename="threshold.pkl"))

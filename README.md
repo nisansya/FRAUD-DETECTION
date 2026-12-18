@@ -99,7 +99,7 @@ pip install -r requirements.txt4.
 streamlit run app.py
 ```
 
-### 🐳 Run with Docker (Recommended)
+### 🐳 Run with Docker
 You don't need Python or any setup. Just Docker.
 Option 1: Pull from Docker Hub
 ```bash
